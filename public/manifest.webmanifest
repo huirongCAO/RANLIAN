@@ -1,0 +1,19 @@
+{
+  "name": "燃练 - 健身记录",
+  "short_name": "燃练",
+  "description": "手机优先的健身训练记录与精神氮泵 PWA。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#111111",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
